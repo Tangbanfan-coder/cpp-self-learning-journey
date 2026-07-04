@@ -1,0 +1,30 @@
+# Build outputs
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.lib
+*.dll
+*.exp
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.lastbuildstate
+*.unsuccessfulbuild
+
+# Visual Studio files
+.vs/
+*.sdf
+*.suo
+*.user
+*.aps
+*.ncb
+*.opensdf
+*.opendb
+*.db
+*.cache
+ipch/
