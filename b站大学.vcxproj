@@ -19,7 +19,19 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Polymorphism\虚析构和纯虚析构.cpp" />
+    <ClCompile Include="boss.cpp" />
+    <ClCompile Include="employee.cpp" />
+    <ClCompile Include="stauff.cpp" />
+    <ClCompile Include="manager.cpp" />
+    <ClCompile Include="WorkerManager.cpp" />
+    <ClCompile Include="职工管理系统案例.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="boss.h" />
+    <ClInclude Include="employee.h" />
+    <ClInclude Include="manager.h" />
+    <ClInclude Include="stauff.h" />
+    <ClInclude Include="WorkerManager.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>

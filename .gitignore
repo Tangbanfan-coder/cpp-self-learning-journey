@@ -28,3 +28,6 @@ Release/
 *.db
 *.cache
 ipch/
+
+# Data files
+empFile.txt
